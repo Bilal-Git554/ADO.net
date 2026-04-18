@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Default" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="Students_Info/Employee_DataBase/Employee_DataBase.csproj">
+    <BuildType Solution="Default|*" Project="Release" />
+  </Project>
+</Solution>
